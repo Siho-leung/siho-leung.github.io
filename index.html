@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>梁世雄 (Shixiong Liang)</title>
+<meta name="description" content="梁世雄 (Shixiong Liang) — 中国工商银行软件开发中心系统二部。研究方向：网络防火墙、知识工程、人工智能应用。">
+<meta property="og:title" content="梁世雄 (Shixiong Liang)">
+<meta property="og:description" content="中国工商银行软件开发中心系统二部 · 网络防火墙、知识工程、人工智能应用">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f4c81'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23fff' font-family='PingFang SC,Microsoft YaHei,sans-serif'%3E%E6%A2%81%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f5f7fa;
+    --card: #ffffff;
+    --text: #1b2430;
+    --muted: #5c6b7a;
+    --accent: #0f4c81;
+    --accent-strong: #0c3d68;
+    --accent-soft: #e9f1f9;
+    --border: #e3e8ee;
+    --shadow: 0 1px 2px rgba(16, 32, 48, .04), 0 8px 24px rgba(16, 32, 48, .05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f141a;
+      --card: #161d26;
+      --text: #e8edf2;
+      --muted: #93a1b0;
+      --accent: #82bcf5;
+      --accent-strong: #a8d0fa;
+      --accent-soft: #1b2a3b;
+      --border: #243040;
+      --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 28px rgba(0, 0, 0, .35);
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 40px 22px 56px; }
+
+  /* language switch */
+  html[data-lang="zh"] .en { display: none !important; }
+  html[data-lang="en"] .zh { display: none !important; }
+
+  .topbar { display: flex; justify-content: flex-end; margin-bottom: 6px; }
+  .lang-switch { display: inline-flex; border: 1px solid var(--border); border-radius: 999px; overflow: hidden; background: var(--card); }
+  .lang-switch button {
+    appearance: none; border: 0; background: transparent; color: var(--muted);
+    font: inherit; font-size: 13px; padding: 4px 14px; cursor: pointer; line-height: 1.6;
+  }
+  .lang-switch button.on { background: var(--accent); color: #fff; }
+  html[data-lang="en"] .lang-switch button[data-set="en"],
+  html[data-lang="zh"] .lang-switch button[data-set="zh"] { background: var(--accent); color: #fff; }
+
+  header.hero { display: flex; align-items: center; gap: 22px; margin: 14px 0 30px; flex-wrap: wrap; }
+  .avatar {
+    width: 84px; height: 84px; border-radius: 50%;
+    background: linear-gradient(145deg, #1a6fb5, #0c3d68);
+    color: #fff; display: flex; align-items: center; justify-content: center;
+    font-size: 36px; font-weight: 600; flex: 0 0 auto;
+    box-shadow: 0 6px 18px rgba(15, 76, 129, .28);
+    letter-spacing: 0;
+  }
+  .hero-main { flex: 1 1 300px; min-width: 0; }
+  h1 { margin: 0; font-size: 32px; line-height: 1.25; letter-spacing: .5px; }
+  h1 .latin { font-size: 19px; font-weight: 500; color: var(--muted); letter-spacing: 0; margin-left: 6px; }
+  .role { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
+  .actions { display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 7px 15px; border-radius: 8px; font-size: 14px; line-height: 1.4;
+    border: 1px solid var(--border); color: var(--text); background: var(--card);
+    transition: background .15s ease, border-color .15s ease, transform .15s ease;
+  }
+  .btn:hover { text-decoration: none; border-color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { background: var(--accent-strong); border-color: var(--accent-strong); }
+  .btn svg { width: 15px; height: 15px; flex: 0 0 auto; }
+
+  section.card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+    padding: 24px 28px; margin-bottom: 18px; box-shadow: var(--shadow);
+  }
+  section.card h2 {
+    margin: 0 0 12px; font-size: 15px; font-weight: 700; letter-spacing: 1.5px;
+    text-transform: uppercase; color: var(--accent); display: flex; align-items: center; gap: 8px;
+  }
+  section.card h2::before {
+    content: ""; width: 4px; height: 16px; border-radius: 2px; background: var(--accent); display: inline-block;
+  }
+  section.card p { margin: 0; }
+  section.card p + p { margin-top: 10px; }
+  .muted { color: var(--muted); }
+
+  .interests { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 4px; }
+  .interest {
+    border: 1px solid var(--border); border-radius: 12px; padding: 16px 16px 14px;
+    background: linear-gradient(180deg, var(--accent-soft), transparent 70%);
+  }
+  .interest .zh-t { font-weight: 650; font-size: 16px; }
+  .interest .sub { color: var(--muted); font-size: 13px; margin-top: 4px; line-height: 1.6; }
+  .interest .idx { font-size: 12px; color: var(--accent); font-weight: 700; letter-spacing: 1px; }
+
+  .pub { display: flex; gap: 12px; align-items: flex-start; }
+  .badge {
+    flex: 0 0 auto; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); margin-top: 3px; white-space: nowrap;
+  }
+  .pub-text { flex: 1; }
+  .pub-text .what { font-weight: 600; }
+  .pub-text .meta { color: var(--muted); font-size: 14px; margin-top: 2px; }
+
+  .contact-list { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 4px; }
+  .contact-item {
+    display: flex; align-items: center; gap: 10px; padding: 12px 14px;
+    border: 1px solid var(--border); border-radius: 10px; min-width: 0;
+  }
+  .contact-item svg { width: 18px; height: 18px; color: var(--accent); flex: 0 0 auto; }
+  .contact-item.wide { grid-column: 1 / -1; }
+  .contact-item .label { font-size: 12px; color: var(--muted); line-height: 1.3; }
+  .contact-item .value { font-size: 14px; word-break: break-all; line-height: 1.45; }
+
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 30px; }
+  footer .dot { margin: 0 6px; opacity: .5; }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 26px 16px 40px; }
+    .interests { grid-template-columns: 1fr; }
+    .contact-list { grid-template-columns: 1fr; }
+    h1 { font-size: 27px; }
+    h1 .latin { display: block; margin-left: 0; margin-top: 2px; }
+    section.card { padding: 18px 18px; }
+    header.hero { gap: 16px; }
+    .avatar { width: 66px; height: 66px; font-size: 29px; }
+  }
+  @media print {
+    body { background: #fff; }
+    .topbar, .actions { display: none; }
+    section.card { box-shadow: none; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar">
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set="zh">中文</button>
+      <button type="button" data-set="en">EN</button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="avatar" aria-hidden="true">梁</div>
+    <div class="hero-main">
+      <h1>
+        <span class="zh">梁世雄</span>
+        <span class="en">Shixiong Liang</span>
+        <span class="latin zh">Shixiong Liang</span>
+        <span class="latin en">梁世雄</span>
+      </h1>
+      <p class="role">
+        <span class="zh">中国工商银行软件开发中心 · 系统二部</span>
+        <span class="en">Software Development Center · System Department II, Industrial and Commercial Bank of China (ICBC)</span>
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:saihong_leung@163.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <span class="zh">邮箱</span><span class="en">Email</span>
+        </a>
+        <a class="btn" href="https://github.com/Siho-leung" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2><span class="zh">个人简介</span><span class="en">About</span></h2>
+    <p class="zh">梁世雄，现就职于中国工商银行软件开发中心系统二部，主要关注网络防火墙、知识工程与人工智能应用方向。</p>
+    <p class="en">Shixiong Liang works at System Department II, Software Development Center, Industrial and Commercial Bank of China (ICBC). His work and research interests include network firewalls, knowledge engineering, and applied artificial intelligence.</p>
+  </section>
+
+  <section class="card">
+    <h2><span class="zh">研究方向</span><span class="en">Research Interests</span></h2>
+    <div class="interests">
+      <div class="interest">
+        <div class="idx">01</div>
+        <div class="zh-t">
+          <span class="zh">网络防火墙</span>
+          <span class="en">Network Firewall</span>
+        </div>
+        <div class="sub">
+          <span class="zh">网络边界安全与访问控制</span>
+          <span class="en">Network perimeter security &amp; access control</span>
+        </div>
+      </div>
+      <div class="interest">
+        <div class="idx">02</div>
+        <div class="zh-t">
+          <span class="zh">知识工程</span>
+          <span class="en">Knowledge Engineering</span>
+        </div>
+        <div class="sub">
+          <span class="zh">知识表示、组织与管理</span>
+          <span class="en">Knowledge representation &amp; management</span>
+        </div>
+      </div>
+      <div class="interest">
+        <div class="idx">03</div>
+        <div class="zh-t">
+          <span class="zh">人工智能应用</span>
+          <span class="en">Applied Artificial Intelligence</span>
+        </div>
+        <div class="sub">
+          <span class="zh">人工智能在业务场景中的落地</span>
+          <span class="en">AI applications in practical scenarios</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="zh">论文与成果</span><span class="en">Publications</span></h2>
+    <div class="pub">
+      <span class="badge"><span class="zh">准备中</span><span class="en">In preparation</span></span>
+      <div class="pub-text">
+        <div class="what">
+          <span class="zh">公开论文正在准备中，后续将在此更新。</span>
+          <span class="en">Publications are in preparation and will be listed here once available.</span>
+        </div>
+        <div class="meta">
+          <span class="zh">更新于 2026 年 12 月</span>
+          <span class="en">Last updated December 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="zh">联系方式</span><span class="en">Contact</span></h2>
+    <div class="contact-list">
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+        <div>
+          <div class="label"><span class="zh">主邮箱</span><span class="en">Primary Email</span></div>
+          <div class="value"><a href="mailto:saihong_leung@163.com">saihong_leung@163.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="21" width="18" height="1" rx="0"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/><path d="M9 10h.01M12 10h.01M15 10h.01"/></svg>
+        <div>
+          <div class="label"><span class="zh">单位邮箱</span><span class="en">Institutional Email</span></div>
+          <div class="value"><a href="mailto:liangsx@sdc.icbc.com.cn">liangsx@sdc.icbc.com.cn</a></div>
+        </div>
+      </div>
+      <div class="contact-item wide">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        <div>
+          <div class="label">GitHub</div>
+          <div class="value"><a href="https://github.com/Siho-leung" target="_blank" rel="noopener">github.com/Siho-leung</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="zh">© 2026 梁世雄 (Shixiong Liang)</span>
+    <span class="en">© 2026 Shixiong Liang (梁世雄)</span>
+    <span class="dot">·</span>
+    <span>Hosted on GitHub Pages</span>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll('.lang-switch button');
+    function setLang(lang) {
+      root.setAttribute('data-lang', lang);
+      root.setAttribute('lang', lang === 'zh' ? 'zh-CN' : 'en');
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.toggle('on', buttons[i].getAttribute('data-set') === lang);
+      }
+    }
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener('click', function () {
+        setLang(this.getAttribute('data-set'));
+      });
+    }
+    setLang('zh');
+  })();
+</script>
+</body>
+</html>
